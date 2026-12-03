@@ -1,0 +1,5 @@
+{
+  "name": "mis-mods-pausa",
+  "owner": { "name": "infantoken" },
+  "plugins": [{ "name": "pausa-activa", "source": "./" }]
+}

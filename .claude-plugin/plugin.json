@@ -1,0 +1,6 @@
+{
+  "name": "pausa-activa",
+  "version": "0.1.0",
+  "description": "Recordatorio amable para pausar, estirarte y tomar agua, encima del cuadro donde escribes. /pausa para cambiar el intervalo o apagarlo.",
+  "types": "./types/index.d.ts"
+}
